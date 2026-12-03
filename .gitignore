@@ -1,0 +1,18 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+_pycache_/
+*.py[cod]
+
+# Compiled C/C++ executables
+hello
+hello_cpp
+sum_cpp
+sum_debug
+debug_program
+
+# Temporary files
+*.o
+*.out
